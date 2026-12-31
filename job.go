@@ -9,8 +9,8 @@ import (
 
 	"github.com/asaskevich/govalidator"
 	"github.com/dgraph-io/badger/v4"
-	"github.com/fox-one/mixin-sdk-go/v2"
-	"github.com/fox-one/mixin-sdk-go/v2/mixinnet"
+	"github.com/fox-one/mixin-sdk-go/v3"
+	"github.com/fox-one/mixin-sdk-go/v3/mixinnet"
 	"github.com/google/uuid"
 	"github.com/zyedidia/generic/mapset"
 	"golang.org/x/sync/errgroup"
