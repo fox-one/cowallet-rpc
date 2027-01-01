@@ -71,8 +71,6 @@ func initMixinClient(ctx context.Context) (*mixin.Client, mixinnet.Key) {
 }
 
 func main() {
-	mixin.UseUserAgent("cowallet-rpc")
-
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, os.Kill)
 	defer stop()
 

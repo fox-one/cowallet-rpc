@@ -2,6 +2,7 @@ package cowallet
 
 import (
 	"encoding/hex"
+	"strings"
 	"testing"
 
 	"github.com/fox-one/mixin-sdk-go/v3"
@@ -39,7 +40,12 @@ func TestDecodeExtra(t *testing.T) {
 
 	t.Log(string(b))
 
-	addr, err := mixin.MixAddressFromString(string(b))
+	s := string(b)
+	if i := strings.LastIndex(s, "/"); i >= 0 {
+		s = s[i+1:]
+	}
+
+	addr, err := mixin.MixAddressFromString(s)
 	if err != nil {
 		t.Fatal(err)
 	}

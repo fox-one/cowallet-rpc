@@ -7,7 +7,7 @@ toolchain go1.27.5
 require (
 	github.com/asaskevich/govalidator v0.0.0-20230301143203-a9d515a09cc2
 	github.com/dgraph-io/badger/v4 v4.2.0
-	github.com/fox-one/mixin-sdk-go/v3 v3.3.0
+	github.com/fox-one/mixin-sdk-go/v3 v3.5.0
 	github.com/go-chi/chi/v5 v5.0.12
 	github.com/google/uuid v1.6.0
 	github.com/pandodao/mtg v1.0.8
