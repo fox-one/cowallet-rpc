@@ -5,7 +5,7 @@ import (
 	"encoding/hex"
 	"fmt"
 
-	"github.com/fox-one/mixin-sdk-go/v2"
+	"github.com/fox-one/mixin-sdk-go/v3"
 )
 
 func (s *Server) submit(ctx context.Context, utxo *mixin.SafeUtxo, id, msg string) error {

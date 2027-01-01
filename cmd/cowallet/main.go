@@ -13,8 +13,8 @@ import (
 
 	"github.com/dgraph-io/badger/v4"
 	backend "github.com/fox-one/cowallet"
-	"github.com/fox-one/mixin-sdk-go/v2"
-	"github.com/fox-one/mixin-sdk-go/v2/mixinnet"
+	"github.com/fox-one/mixin-sdk-go/v3"
+	"github.com/fox-one/mixin-sdk-go/v3/mixinnet"
 	"github.com/shopspring/decimal"
 	"golang.org/x/sync/errgroup"
 )
@@ -71,6 +71,8 @@ func initMixinClient(ctx context.Context) (*mixin.Client, mixinnet.Key) {
 }
 
 func main() {
+	mixin.UseUserAgent("cowallet-rpc")
+
 	ctx, stop := signal.NotifyContext(context.Background(), os.Interrupt, os.Kill)
 	defer stop()
 
